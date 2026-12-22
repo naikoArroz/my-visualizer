@@ -14,13 +14,32 @@ h1 {
     font-weight: bold;
     font-family: cursive;
     padding: 0;
+    color: #141414;
+    transition: color 0.5s ease, transform 0.3s ease;
 
 }
+h1:hover {
+
+    
+    transform: translateY(-3px);
+    color: #303030;
+
+
+}
+
 p {
 
     padding: 0;
     font-weight: bold;
     font-family: cursive;
+    color: #141414;
+    transition: color 0.5s ease
+
+}
+
+p:hover {
+
+    color: #303030;
 
 }
 canvas {
@@ -80,5 +99,30 @@ audio {
     border-radius: 10px;
     filter: invert(90%) hue-rotate(180deg);
     opacity: 0.9;
+
+}
+
+button {
+
+    border-radius: 20px;
+    opacity: 0.9;
+    color: #e2e2e2;
+    background: #303030;
+    border: none;
+    padding: 15px;
+    transition: transform 0.2s ease, background 0.3s ease;
+
+}
+
+button:hover {
+
+    transform: scale(1.1);
+    background: #3a3a3a;
+
+}
+
+button:active {
+
+    transform: scale(0.9);
 
 }
